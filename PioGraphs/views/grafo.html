@@ -176,7 +176,7 @@
       $("body").on("contextmenu", "#diagram .control", function (event) {
         event.preventDefault();
         window.selectedControl = $(this).attr("id");
-        $("<div class='custom-menu'><button class='btn btn-primary' id='delete-control'>Eliminar nodo</button></div>")
+        $("<div class='custom-menu'><button class='btn btn-warning' id='delete-control'>Eliminar nodo</button></div>")
           .appendTo("body")
           .css({ top: event.pageY + "px", left: event.pageX + "px" });
       });
